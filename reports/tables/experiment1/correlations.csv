@@ -1,0 +1,5 @@
+sample,return_type,method,n,correlation
+both_endpoints_matched,simple_return,pearson,9977,0.75549428084340919
+both_endpoints_matched,simple_return,spearman,9977,0.67218578008867047
+both_endpoints_matched,log_return,pearson,9977,0.75636679751520719
+both_endpoints_matched,log_return,spearman,9977,0.67218578008867047

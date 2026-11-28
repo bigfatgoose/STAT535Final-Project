@@ -1,0 +1,11 @@
+{
+  "basis": "both_endpoints_matched_joint_sample",
+  "train_n": 7981,
+  "test_n": 1996,
+  "train_last_interval_end": "2017-07-24",
+  "test_first_interval_start": "2017-07-24",
+  "test_first_interval_end": "2017-07-25",
+  "chronological_no_shuffle": true,
+  "strict_blind_holdout": false,
+  "warning": "Full-sample EDA has viewed this candidate test period; future path samples need their own approved split."
+}

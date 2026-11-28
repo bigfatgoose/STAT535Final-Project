@@ -1,0 +1,192 @@
+{
+  "status": "computed_pending_independent_validation",
+  "experiment": 2,
+  "run_at": "2026-11-27T01:20:27.659734-08:00",
+  "wall_seconds": 10.671502125012921,
+  "python": "3.13.5 | packaged by Anaconda, Inc. | (main, Jun 12 2025, 11:23:37) [Clang 14.0.6 ]",
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "command": ".venv/bin/python scripts/run_experiment2.py",
+  "configuration": {
+    "status": "approved",
+    "approved_date": "2026-11-27",
+    "approval_quote": "\u7528\u7b2c\u4e8c\u79cd\u65b9\u6cd5\u5427\uff0c\u7136\u540e\u5f00\u59cb\u62df\u5408copula\u5bf9\u5e94\u7684\u56db\u79cd\u5206\u5e03\u548ctukey\u5206\u5e03\uff0c\u4e5f\u5c31\u662f\u5b9e\u9a8c\u4e8c",
+    "experiment": 2,
+    "allow_next_experiment": false,
+    "master_seed": 20261127,
+    "validation_stream": 2,
+    "alignment": "adjacent_common_valid_price_dates",
+    "return_type": "log_return",
+    "train_fraction": 0.8,
+    "split": "chronological_floor_no_shuffle",
+    "holdout_status": "evaluation_period_previously_seen_in_EDA_not_blind",
+    "margins": [
+      "Gaussian",
+      "StudentT",
+      "TukeyGH"
+    ],
+    "copulas": [
+      "Gaussian",
+      "StudentT"
+    ],
+    "joint_estimator": "IFM_marginal_MLE_then_copula_MLE",
+    "same_family_both_markets_separate_parameters": true,
+    "bounds": {
+      "location_standardized": [
+        -5.0,
+        5.0
+      ],
+      "scale_standardized": [
+        0.02,
+        5.0
+      ],
+      "margin_df": [
+        2.05,
+        100.0
+      ],
+      "g": [
+        -2.0,
+        2.0
+      ],
+      "h": [
+        0.0001,
+        0.49
+      ],
+      "rho": [
+        -0.995,
+        0.995
+      ],
+      "copula_df": [
+        0.5,
+        100.0
+      ]
+    },
+    "student_margin_df_starts": [
+      3.0,
+      8.0,
+      30.0
+    ],
+    "tgh_starts": [
+      [
+        0.0,
+        0.1
+      ],
+      [
+        -0.15,
+        0.2
+      ],
+      [
+        0.15,
+        0.2
+      ],
+      [
+        0.0,
+        0.35
+      ]
+    ],
+    "copula_df_starts": [
+      2.0,
+      6.0,
+      20.0
+    ],
+    "optimizer": {
+      "maxiter": 600,
+      "ftol": 1e-12,
+      "gtol": 1e-07,
+      "maxls": 40
+    },
+    "inverse_bisections": 60,
+    "inverse_relative_residual_limit": 1e-10,
+    "tail_levels": [
+      0.01,
+      0.025,
+      0.05,
+      0.1
+    ],
+    "qq_plotting_position": "(i-0.5)/n",
+    "output_dir": "reports/experiment2",
+    "table_dir": "reports/tables/experiment2",
+    "figure_dir": "reports/figures/experiment2",
+    "processed_dir": "data/processed/experiment2",
+    "confidence_intervals": "not_reported_IID_standard_errors_not_justified_by_E1",
+    "model_limits": [
+      "finite_log_return_variance_constraints_are_explicit",
+      "h_lower_bound_avoids_one_sided_support_degeneracy",
+      "copula_df_need_not_exceed_two",
+      "mixture_of_calendar_spans_not_equal_calendar_days"
+    ]
+  },
+  "input_integrity": [
+    {
+      "path": "ilxm4iccbrpojgzs.csv",
+      "bytes": 2094461,
+      "sha256": "4fad610a9dcfe129b9606d60a23e8c941d827f1c4e25b84f00dec438d52bf44a",
+      "matches_baseline": true
+    },
+    {
+      "path": "data/raw/ilxm4iccbrpojgzs.csv",
+      "bytes": 2094461,
+      "sha256": "4fad610a9dcfe129b9606d60a23e8c941d827f1c4e25b84f00dec438d52bf44a",
+      "matches_baseline": true
+    },
+    {
+      "path": "cfmrc_pyU8OMHzpqgas1795649933_data.csv",
+      "bytes": 522739,
+      "sha256": "61718e9e015380adf1a1eba092145ef1e0b962defd4d74cc6b6485af64857c65",
+      "matches_baseline": true
+    },
+    {
+      "path": "data/raw/cfmrc_pyU8OMHzpqgas1795649933_data.csv",
+      "bytes": 522739,
+      "sha256": "61718e9e015380adf1a1eba092145ef1e0b962defd4d74cc6b6485af64857c65",
+      "matches_baseline": true
+    },
+    {
+      "path": "Project Proposal.pdf",
+      "bytes": 86113,
+      "sha256": "500257edc1e9262b4cdcf46eeb28d3fe9862012f6d8b169be60ea669bada3d3e",
+      "matches_baseline": true
+    },
+    {
+      "path": "docs/source/Project Proposal.pdf",
+      "bytes": 86113,
+      "sha256": "500257edc1e9262b4cdcf46eeb28d3fe9862012f6d8b169be60ea669bada3d3e",
+      "matches_baseline": true
+    }
+  ],
+  "config_sha256": "221bc3169f87445bfc9343726b90e8ff656823c95e8f776e759eae7221c06cea",
+  "source_selection_config_sha256": "cc6a47eb1ba80f5e8581c683242fc261fc13dce9449f4c69014c653c6c83a27c",
+  "requirements_lock_sha256": "40db1be3d33e6587aa716aa23d7fc6da019abfa9241a38be3aebfa113f80804e",
+  "packages": {
+    "numpy": "2.1.3",
+    "pandas": "2.2.3",
+    "scipy": "1.15.3",
+    "matplotlib": "3.10.0",
+    "statsmodels": "0.14.4"
+  },
+  "code_sha256": {
+    "src/tailrisk/distributions.py": "43e85cc2dff4a64e7cb44068ec70cb8286a5d93383a86c1702ede948a69b4e80",
+    "src/tailrisk/experiment2.py": "416aa032e477668eee551dc5f6c3e15dfc37664055b9b5b59c7619e648293c45",
+    "src/tailrisk/experiment2_outputs.py": "343eb8011f11b0941e78fe344e9d156a5d8f171be0a59c896439c401d770e46e",
+    "src/tailrisk/calendar_audit.py": "c9cf0b951b821275ed511fb9ba29d5aaecffeea275c0281be0ab632b5de8a687",
+    "src/tailrisk/audit.py": "b5b193d584b27bdc6df0a53bc46deae52d166ef77902555501ed072f49614bb2",
+    "scripts/run_experiment2.py": "3d62b7b55cf3b5838fe9f56dc7e33c6a0bd473c80c48b17ebf5447d708ef5f4a"
+  },
+  "artifacts_sha256": {
+    "data/processed/experiment2/common_interval_returns.csv": "5d1b1ed373863c41108f0724da10936c0279d99d2421783ecfbcd55c374c7f80",
+    "reports/tables/experiment2/alignment_sensitivity.csv": "9c9f252691d0d87524cfd4215d352ce17c5cdab8a385d84d43338012d51289af",
+    "reports/tables/experiment2/empirical_finite_tails.csv": "52b50e14b348c2188793fa9ef7189a85ee1fe6d5564248e544d5427de3919cd6",
+    "reports/tables/experiment2/interval_log_scores.csv": "48c94084f6220fe226a2e8705bc83cd837d803f22b802fe3b23d8ad508064826",
+    "reports/tables/experiment2/joint_models.csv": "fa5e5a2f8a9d97dc6f88dc4f83e9cae4c81d1dc1d405f20c4b9f2ab594190caa",
+    "reports/tables/experiment2/margin_fits.csv": "115bafba2bb14b4b455fb92cd215c328f4e39900a304cc8a52138e905de1b7a3",
+    "reports/tables/experiment2/model_finite_tails.csv": "84d615ff7b95bdb9874a78ff40caceb6584fa12cab332aa5634147c302ddd238",
+    "reports/figures/experiment2/evaluation_scores.png": "0bc473ace68557685577abc633d406db15c541081a2e2dd61c784dbd14a33504",
+    "reports/figures/experiment2/finite_tail_comparison.png": "bde52bf812675793d4e4e3368b925fd36ef721d16bf82de43d770ca894870c5c",
+    "reports/figures/experiment2/qq_evaluation.png": "ae7584fad726ed730cf73b025a0da0c343e1bc15bda3db642e294323dd5d0ef5",
+    "reports/figures/experiment2/qq_train.png": "6ec6f954e787ef43c2f83af0ae934da79c2a8fe2d256f37784c6bd4206891eb1",
+    "reports/experiment2/fits.json": "6d381c7e4d649af933d1ae18ab6dd705168e62e9c46040c120311b9307e8d892",
+    "reports/experiment2/sample_split.json": "344c9b38a977cba40bb43f8a35c7219520119ea7577491f1a12728de95f4f306",
+    "reports/experiment2/EXPERIMENT2_REPORT.md": "0410b444e1d9de631ee5d1faa1cd6884bedbc6525fbdcf880e090d3d61e4c9b8"
+  },
+  "randomness_in_fitting": false,
+  "next_experiment_executed": false
+}

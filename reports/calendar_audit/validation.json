@@ -1,0 +1,46 @@
+{
+  "status": "passed",
+  "raw_hashes_before_and_after": {
+    "ilxm4iccbrpojgzs.csv": "4fad610a9dcfe129b9606d60a23e8c941d827f1c4e25b84f00dec438d52bf44a",
+    "data/raw/ilxm4iccbrpojgzs.csv": "4fad610a9dcfe129b9606d60a23e8c941d827f1c4e25b84f00dec438d52bf44a",
+    "cfmrc_pyU8OMHzpqgas1795649933_data.csv": "61718e9e015380adf1a1eba092145ef1e0b962defd4d74cc6b6485af64857c65",
+    "data/raw/cfmrc_pyU8OMHzpqgas1795649933_data.csv": "61718e9e015380adf1a1eba092145ef1e0b962defd4d74cc6b6485af64857c65",
+    "Project Proposal.pdf": "500257edc1e9262b4cdcf46eeb28d3fe9862012f6d8b169be60ea669bada3d3e",
+    "docs/source/Project Proposal.pdf": "500257edc1e9262b4cdcf46eeb28d3fe9862012f6d8b169be60ea669bada3d3e"
+  },
+  "checks": [
+    "raw CSV vs E1 pandas date/price/row provenance",
+    "common price dates identical to E1",
+    "native interval set vs saved joint sample",
+    "omitted common interval runs vs retained path gaps",
+    "unilateral dates exhaust all interior records",
+    "market sample flow identities"
+  ],
+  "python": "3.13.5 | packaged by Anaconda, Inc. | (main, Jun 12 2025, 11:23:37) [Clang 14.0.6 ]",
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "pandas": "2.2.3",
+  "randomness_used": false,
+  "command": ".venv/bin/python scripts/audit_calendar_alignment.py",
+  "code_config_inputs_sha256": {
+    "configs/calendar_audit.json": "c440ad84f1ecd0ca7f1466428c1a3757f66b20d8b238a811f02fbf9f6394ccaf",
+    "configs/phase0.json": "54228156feb5412147783cbd5377286e833b161a2f2d850659601ae5c7cf45f0",
+    "configs/experiment1.json": "cc6a47eb1ba80f5e8581c683242fc261fc13dce9449f4c69014c653c6c83a27c",
+    "src/tailrisk/calendar_audit.py": "c9cf0b951b821275ed511fb9ba29d5aaecffeea275c0281be0ab632b5de8a687",
+    "scripts/audit_calendar_alignment.py": "5a6bdcbcf2e59980ed46226358d6b0d83534ce54d998314005e9ce44709d116f",
+    "requirements-lock.txt": "40db1be3d33e6587aa716aa23d7fc6da019abfa9241a38be3aebfa113f80804e",
+    "data/interim/experiment1/cleaning_trace.csv": "a65a8ddf5dcb5398c940d8f61d389fbe7a31ee925c24b1adcf695d0d494e006e",
+    "data/processed/experiment1/common_price_endpoints.csv": "ece5d5558fcfbfa7b129427e02d50f01f1a51346305ec427ddf98c0e5887e6cb",
+    "data/processed/experiment1/joint_returns.csv": "ddab9c4e968becf75cffaf5bb0aff874147c750394bc13f0d6b66b8e4a50d4e5"
+  },
+  "output_sha256": {
+    "all_common_intervals.csv": "9b43f9ef8a4388e15ca046ecd411c37cde611b8edb87e10e5be7b1dac96d8f33",
+    "duration_counts.csv": "dc1989653e01485e6a8f1754f79289ebe7573f0b0ab0affd5aec46ed5dacdac6",
+    "gap_runs.csv": "10f2cff7db90eb420f6e6419c41eae2f230c97f1ddf8c6fd2f6b9e5123bc790c",
+    "interval_patterns.csv": "e1d495dc6d3deb502779815ad0b435e94eb27a68a176cc6d433d33528a5d62ca",
+    "mismatched_intervals.csv": "60537214d9fca8efff901ff28734fe2f9a0b3cf8e16ab48cd8941a18dbe5d753",
+    "monthly_counts.csv": "7aa60c189df4edea4af1f76a4ec7bc38d70202dff1718bdcab9ea017f52c5ef6",
+    "unilateral_dates.csv": "3dc64291e2dff247c7f079245b08cf6caeddd2e6000685a0fcda069b86181461",
+    "yearly_counts.csv": "603287367e825fcfe22723f6fbdeed363c6d0bbadd319c5170c239c29d29af4a",
+    "summary.json": "64a3510f8bcecae2cbed391b464eb896e4df56934584cee7f0bb58a3351f2d29"
+  }
+}

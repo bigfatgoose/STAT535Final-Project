@@ -1,0 +1,22 @@
+{
+  "status": "proposed_not_approved_not_executed",
+  "master_seed": 20261127,
+  "primary_us": {"source": "index_export", "ticker": "I0003", "price_column": "prccd"},
+  "primary_ca": {"source": "cfmrc", "price_column": "ind1-S&P/TSX Composite Daily Price Index"},
+  "ca_crosscheck": {"source": "index_export", "ticker": "CI0051", "price_column": "prccd"},
+  "return_basis": "price_index_local_market_units_no_fx_model",
+  "daily_joint_alignment": "match_both_interval_start_and_end_on_native_calendars",
+  "multiperiod_candidate_alignment": "common_observed_price_endpoints_then_returns_label_as_joint_observation_steps",
+  "fill_missing": false,
+  "winsorize": false,
+  "quantiles": [0.01, 0.05, 0.5, 0.95, 0.99],
+  "acf_max_lag": 20,
+  "diagnostic_lags": [5, 10, 20],
+  "ljung_box_model_df": 0,
+  "arch_lm_ddof": 1,
+  "significance_level": 0.05,
+  "multiple_test_reporting": "raw_and_holm_within_18_prespecified_tests",
+  "future_train_fraction": 0.8,
+  "future_split_order": "chronological_no_shuffle",
+  "open_decisions": ["verify_export_dictionary", "confirm_primary_ca_source", "confirm_price_return_scope_and_fx_limitation", "confirm_calendar_and_horizon_definition"]
+}

@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "checks": [
+    "isolated_python_environment",
+    "six_original_and_archive_sha256_matches",
+    "standard_library_counts_dates_keys_missing_and_order",
+    "decimal_price_differences_and_missing_pair_denominator",
+    "direct_and_transitive_versions_and_pip_check",
+    "notebook_schema_and_no_saved_outputs",
+    "synthetic_edge_case_tests"
+  ],
+  "next_experiment_executed": false,
+  "scope": "Input audit, environment and notebook structure only; notebook execution checked separately."
+}

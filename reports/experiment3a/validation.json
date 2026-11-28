@@ -1,0 +1,47 @@
+{
+  "status": "passed",
+  "experiment": "3a",
+  "run_manifest_sha256": "33ced8d09fd783bebbc7f6e0304a939e7f623e30cc01b2560061597ff5ec29a0",
+  "checks": [
+    "unchanged raw/archive and E1/E2 artifacts",
+    "exact locked environment",
+    "all common intervals and split retained",
+    "all conditional variances vs scalar recurrence",
+    "all marginal densities and PIT vs independent conditional distributions",
+    "future/current return perturbation does not change current forecast",
+    "all GARCH joint scores vs conditional factorization",
+    "static scores identical to E2",
+    "independent period-rank tails",
+    "predictive tail counts and expectation identities",
+    "all residual diagnostics vs independent LB/ARCH/Holm formulas",
+    "finite tail probabilities vs latent-space integrals",
+    "stationarity/positive variance/positive definite copula constraints",
+    "all multistart optimizations converge without active bounds",
+    "unit tests including analytic limits and synthetic GARCH recovery"
+  ],
+  "max_variance_reference_error": 2.710505431213761e-20,
+  "max_density_reference_error": 3.552713678800501e-15,
+  "max_joint_score_reference_error": 1.4210854715202004e-14,
+  "optimizer_runs": 26,
+  "max_multistart_nll_spread": 1.770195101613581e-11,
+  "max_diagnostic_statistic_reference_error": 5.4569682106375694e-12,
+  "max_tail_integral_reference_error": 2.3233359680574495e-11,
+  "synthetic_seed": {
+    "entropy": 20261127,
+    "spawn_key": [
+      3,
+      0
+    ]
+  },
+  "check_code_sha256": "69602ae92dc6e615c7303761f43968aa17f06ee0330fa4bc927fbb46e522daa0",
+  "test_source_sha256": {
+    "tests/reference_math.py": "63ec10b9a59e2f72b3d72193716c90ebb687eaa0046be6f4920114542a3692cf",
+    "tests/test_audit.py": "acfd6035ab81a5f1a2aafd0c04effa9dfb478fb45087a7c9253e423b248af5c9",
+    "tests/test_distributions.py": "dec4caaed36e029813a778fefff9076338b18435ae4e35303bbcb0bb5b8d3c72",
+    "tests/test_eda.py": "80a4091542e89812e97ba67c4f6e57ceeebbb9ea4cf0dea7ee8df1585fcb4c8a",
+    "tests/test_garch.py": "c9a621c8f1e79017738636d6f95374ace9a03dc272382cdcf4e03b4487f7b76b"
+  },
+  "unit_tests_sha256": "77983399f8720e4e0d4ce9cfdcfdceae0fbae9479f7f57028e6b35dbd03c71f6",
+  "pareto_fitted": false,
+  "drawdown_simulation_executed": false
+}

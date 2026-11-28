@@ -1,0 +1,53 @@
+{
+  "status": "passed",
+  "experiment": 2,
+  "run_manifest_sha256": "f4b134241319fbf8a6e57aa8f9bcc10105b74c2615d36b535a83730d30fdcb67",
+  "checks": [
+    "six raw/archive hashes before and after",
+    "locked isolated environment",
+    "all common returns vs raw CSV Decimal and math.log",
+    "all native aggregation identities",
+    "source row provenance and chronological split",
+    "all marginal log densities vs independent reference",
+    "all TGH roots vs independent Brent",
+    "Student-t estimates vs scipy.stats.t.fit",
+    "Gaussian estimates vs analytic MLE",
+    "AD and marginal information criteria",
+    "all six joint scores vs independent conditional Gaussian/t factorization",
+    "positive definite copula shapes",
+    "limiting t-tail coefficient vs quadrature",
+    "29 multi-start optimizations and no active bounds",
+    "E1 research artifacts unchanged",
+    "unit tests including synthetic recovery"
+  ],
+  "max_return_error": 1.829265905417543e-15,
+  "max_native_aggregation_error": 3.5193202518879474e-16,
+  "max_margin_reference_error": 1.092459456231154e-13,
+  "max_TGH_inverse_relative_residual": 7.811199483289715e-16,
+  "max_joint_reference_error": 1.5987211554602254e-13,
+  "optimizer_runs": 29,
+  "max_multistart_mean_nll_spread": 1.798983184642111e-11,
+  "synthetic_seed": {
+    "entropy": 20261127,
+    "parent_spawn_key": [
+      2
+    ],
+    "child_spawn_keys": [
+      [
+        2,
+        0
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        2,
+        2
+      ]
+    ]
+  },
+  "check_code_sha256": "0c9e5ff33117cb61331b1f8eaed2e1e03efc0a5559daa4ca1aadef7af7b38922",
+  "unit_tests_sha256": "51e0e76dba495d0f2d2d29283cc8ff3bb449078490348981e4d05fecc5443253",
+  "next_experiment_executed": false
+}

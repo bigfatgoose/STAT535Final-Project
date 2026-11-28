@@ -1,0 +1,3 @@
+market,selected_price_rows,sorted_price_rows,first_rows_without_return,other_invalid_returns,valid_native_returns,joint_paired_returns,unmatched_end_dates,mismatched_start_dates,price_rows_deleted,price_values_filled,extreme_returns_removed
+US,10585,10585,1,0,10584,9977,217,390,0,0,0
+CA,12074,12074,1,0,12073,9977,1706,390,0,0,0

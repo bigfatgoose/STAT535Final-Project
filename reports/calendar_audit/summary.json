@@ -1,0 +1,36 @@
+{
+  "span": [
+    "1983-12-30",
+    "2025-12-31"
+  ],
+  "price_dates": {
+    "US": 10585,
+    "CA": 10564
+  },
+  "common_price_dates": 10368,
+  "union_price_dates": 10781,
+  "only_dates": {
+    "US": 217,
+    "CA": 196
+  },
+  "out_of_overlap_dates": {
+    "US": 0,
+    "CA": 1510
+  },
+  "common_intervals": 10367,
+  "strict_intervals": 9977,
+  "affected_intervals": 390,
+  "affected_percent": 3.7619369152117295,
+  "longer_native_interval": {
+    "CA": 201,
+    "US": 189
+  },
+  "gap_runs": 373,
+  "gap_run_lengths": {
+    "1": 356,
+    "2": 17
+  },
+  "gap_percent_of_retained_transitions": 3.73897353648757,
+  "known_missing_primary_prices": 0,
+  "caution": "No missing cells does not prove that every expected trading date is present."
+}

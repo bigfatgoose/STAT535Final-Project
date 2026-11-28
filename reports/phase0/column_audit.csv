@@ -1,0 +1,15 @@
+source,column,raw_dtype,parsed_dtype,rows,missing,missing_rate,missing_tokens_seen,invalid_nonmissing_tokens,infinite,whitespace_cells
+index_export,tic,string,string,21245,0,0.0,{},0,0,0
+index_export,datadate,string,datetime64[ns],21245,0,0.0,{},0,0,0
+index_export,gvkeyx,string,string,21245,0,0.0,{},0,0,0
+index_export,conm,string,string,21245,0,0.0,{},0,0,0
+index_export,dvpsxd,string,Float64,21245,15227,0.7167333490232995,"{"""": 15227}",0,0,0
+index_export,prccd,string,Float64,21245,98,0.004612850082372323,"{"""": 98}",0,0,0
+index_export,prccddiv,string,Float64,21245,11673,0.5494469286891033,"{"""": 11673}",0,0,0
+index_export,prccddivn,string,Float64,21245,21245,1.0,"{"""": 21245}",0,0,0
+index_export,prchd,string,Float64,21245,98,0.004612850082372323,"{"""": 98}",0,0,0
+index_export,prcld,string,Float64,21245,98,0.004612850082372323,"{"""": 98}",0,0,0
+cfmrc,trdate-Date,string,datetime64[ns],12074,0,0.0,{},0,0,0
+cfmrc,rel_dt-Relative Trade Day Number,string,Int64,12074,0,0.0,{},0,0,0
+cfmrc,ind1-S&P/TSX Composite Daily Price Index,string,Float64,12074,0,0.0,{},0,0,0
+cfmrc,ind2-S&P/TSX Composite Daily Total Return Index,string,Float64,12074,0,0.0,{},0,0,0

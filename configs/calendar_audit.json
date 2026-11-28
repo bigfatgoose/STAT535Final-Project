@@ -1,0 +1,9 @@
+{
+  "as_of_date": "2026-11-27",
+  "master_seed": 20261127,
+  "scope": "supplementary_date_alignment_audit_no_model_fitting",
+  "output_dir": "reports/calendar_audit",
+  "source_config": "configs/phase0.json",
+  "experiment1_config": "configs/experiment1.json",
+  "allow_model_fitting": false
+}

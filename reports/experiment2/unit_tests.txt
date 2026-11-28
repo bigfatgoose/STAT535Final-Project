@@ -1,0 +1,32 @@
+test_bad_date_and_numeric_tokens_are_exposed (test_audit.AuditTests.test_bad_date_and_numeric_tokens_are_exposed) ... ok
+test_comparison_does_not_count_missing_as_agreement (test_audit.AuditTests.test_comparison_does_not_count_missing_as_agreement) ... ok
+test_duplicate_keys_differ_from_duplicate_rows (test_audit.AuditTests.test_duplicate_keys_differ_from_duplicate_rows) ... ok
+test_header_and_preamble_are_not_guessed (test_audit.AuditTests.test_header_and_preamble_are_not_guessed) ... ok
+test_missing_not_zero_and_identifiers_preserved (test_audit.AuditTests.test_missing_not_zero_and_identifiers_preserved) ... ok
+test_ragged_record_rejected (test_audit.AuditTests.test_ragged_record_rejected) ... ok
+test_source_change_detected (test_audit.AuditTests.test_source_change_detected) ... ok
+test_ad_manual_formula (test_distributions.DistributionChecks.test_ad_manual_formula) ... ok
+test_copula_reference_densities (test_distributions.DistributionChecks.test_copula_reference_densities) ... ok
+test_density_normalization_in_observation_space (test_distributions.DistributionChecks.test_density_normalization_in_observation_space) ... ok
+test_derivative_and_monotonicity (test_distributions.DistributionChecks.test_derivative_and_monotonicity) ... ok
+test_extreme_probabilities_not_clipped (test_distributions.DistributionChecks.test_extreme_probabilities_not_clipped) ... ok
+test_h_zero_support_and_inverse (test_distributions.DistributionChecks.test_h_zero_support_and_inverse) ... ok
+test_independence_and_t_dependence_at_zero_rho (test_distributions.DistributionChecks.test_independence_and_t_dependence_at_zero_rho) ... ok
+test_inverse_against_independent_brent (test_distributions.DistributionChecks.test_inverse_against_independent_brent) ... ok
+test_normal_limit (test_distributions.DistributionChecks.test_normal_limit) ... ok
+test_quantile_cdf_roundtrip (test_distributions.DistributionChecks.test_quantile_cdf_roundtrip) ... ok
+test_synthetic_parameter_recovery (test_distributions.DistributionChecks.test_synthetic_parameter_recovery) ... ok
+test_duplicate_date_fails (test_eda.ReturnTests.test_duplicate_date_fails) ... ok
+test_holiday_pair_must_match_start_and_end (test_eda.ReturnTests.test_holiday_pair_must_match_start_and_end) ... ok
+test_holm_and_rank_ties_known_answers (test_eda.ReturnTests.test_holm_and_rank_ties_known_answers) ... ok
+test_independent_formulas_on_fixed_seed_fixture (test_eda.ReturnTests.test_independent_formulas_on_fixed_seed_fixture) ... ok
+test_large_true_returns_are_retained (test_eda.ReturnTests.test_large_true_returns_are_retained) ... ok
+test_missing_blocks_both_sides_not_bridged (test_eda.ReturnTests.test_missing_blocks_both_sides_not_bridged) ... ok
+test_nonpositive_price_not_repaired (test_eda.ReturnTests.test_nonpositive_price_not_repaired) ... ok
+test_sorting_known_returns_and_provenance (test_eda.ReturnTests.test_sorting_known_returns_and_provenance) ... ok
+test_weekend_kept_but_flagged (test_eda.ReturnTests.test_weekend_kept_but_flagged) ... ok
+
+----------------------------------------------------------------------
+Ran 27 tests in 2.819s
+
+OK

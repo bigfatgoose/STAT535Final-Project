@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "experiment": "3a",
+  "code_cells_executed": 9,
+  "kernel": "stat-final-project",
+  "source_notebook_sha256": "4c2f5ac631d0afd868cf7bc1a30f9df932072ac289df27994267ffd53396006b",
+  "source_kept_without_outputs": true,
+  "executed_copy_sha256": "e3eff5f3d24b8cbab83c3076178a6315ae5740bba6295b4684c6db8e0e20da21",
+  "command_line_and_notebook_artifacts_identical": true,
+  "artifact_count": 16,
+  "run_manifest_sha256": "33ced8d09fd783bebbc7f6e0304a939e7f623e30cc01b2560061597ff5ec29a0",
+  "pareto_fitted": false,
+  "drawdown_simulation_executed": false
+}

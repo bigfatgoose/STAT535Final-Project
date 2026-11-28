@@ -1,0 +1,33 @@
+{
+  "status": "passed",
+  "experiment": 1,
+  "checks": [
+    "authorization_scope",
+    "input_code_config_artifact_hashes",
+    "locked_environment",
+    "all_source_adjacent_returns_against_csv_decimal_and_math_log",
+    "both_endpoint_joint_key_intersection_and_flow",
+    "simple_log_identity",
+    "descriptive_central_moments_and_linear_quantiles",
+    "pearson_and_tie_aware_spearman_reference",
+    "independent_acf_ljungbox_arch_regression_and_holm",
+    "chronological_candidate_split_and_disclosure",
+    "synthetic_tests_runtime_warnings_are_errors"
+  ],
+  "input_hash_checks": 6,
+  "joint_n": 9977,
+  "native_n": {
+    "US": 10584,
+    "CA": 12073
+  },
+  "max_independent_statistic_absolute_error": 5.9117155615240335e-12,
+  "unit_tests": 16,
+  "run_manifest_sha256": "f9af9910db8378e78b0736ab11a93398856fb18b4ce748cbe1e2bda8ede18a25",
+  "verification_code_sha256": {
+    "scripts/check_experiment1.py": "02c4813d00392329abde41836a95c793c483cb9e8071ad335176467441e8b23b",
+    "tests/reference_math.py": "63ec10b9a59e2f72b3d72193716c90ebb687eaa0046be6f4920114542a3692cf",
+    "tests/test_eda.py": "80a4091542e89812e97ba67c4f6e57ceeebbb9ea4cf0dea7ee8df1585fcb4c8a"
+  },
+  "next_experiment_executed": false,
+  "notebook_execution": "See notebook_validation.json; not inferred from these checks."
+}
