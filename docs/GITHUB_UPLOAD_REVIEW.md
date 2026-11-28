@@ -2,7 +2,7 @@
 
 日期：2026-11-28（America/Vancouver）。目标：`bigfatgoose/STAT535Final-Project`。
 
-**当前只准备本地提交，尚未推送。GitHub 官方 API 已核实目标仓库当前为 Public（private=false），不是用户要求的 Private。必须先改为 Private、重新核实并完成本清单审阅，才可上传。**
+**上传前核验已完成：用户审阅本清单后回复“确认”，并完成 GitHub 登录。2026-11-28 已将原先 Public 的空仓库改为 Private，设置页明确显示“currently private”；Git 认证成功，远端尚无分支。下列 121 个文件获准上传，原始数据与逐行输出继续留在本地。**
 
 ## 本次整理
 
