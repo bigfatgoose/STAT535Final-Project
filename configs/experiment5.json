@@ -1,0 +1,53 @@
+{
+  "status": "approved",
+  "experiment": "5",
+  "title": "Finite-State Reversible vs. Non-Reversible Markov Chains",
+  "scope": "finite_state_markov_chain_theory_benchmarks_and_counterexamples",
+  "allow_next_experiment": false,
+  "master_seed": 20261127,
+  "experiment_seed": 53501,
+  "output_dir": "reports/experiment5",
+  "table_dir": "reports/tables/experiment5",
+  "figure_dir": "reports/figures/experiment5",
+  "benchmarks": [
+    "uniform_cycle",
+    "discrete_bimodal"
+  ],
+  "primary_parameters": {
+    "n_states": 10,
+    "lazy_stay": 0.1,
+    "uniform_cycle_flip_rate": 0.15,
+    "uniform_cycle_counterexample_flip_rate": 0.45,
+    "discrete_bimodal_flip_rate": 0.10,
+    "discrete_bimodal_counterexample_flip_rate": 0.50
+  },
+  "monte_carlo": {
+    "chain_length": 1000,
+    "replications": 2000,
+    "chain_length_convergence_grid": [200, 500, 1000, 2000, 5000]
+  },
+  "sweeps": {
+    "gamma_grid": [0.05, 0.10, 0.15, 0.20, 0.25, 0.30, 0.35, 0.40, 0.45, 0.50, 0.55, 0.60, 0.65],
+    "n_grid": [6, 8, 10, 12, 14, 16]
+  },
+  "tolerances": {
+    "row_sum_tol": 1e-12,
+    "stationarity_tol": 1e-12,
+    "reversible_detailed_balance_tol": 1e-12,
+    "nonreversible_detailed_balance_min": 1e-3,
+    "marginal_tol": 1e-12,
+    "poisson_residual_tol": 1e-10,
+    "poisson_centering_tol": 1e-10,
+    "empirical_rel_tol": 0.10
+  },
+  "scope_guardrail": {
+    "decoupled_from_exp1_to_exp4": true,
+    "contains_exp6_financial_sampler": false
+  },
+  "excluded_this_step": [
+    "subset_simulation",
+    "financial_path_mcmc",
+    "drawdown_simulation",
+    "extreme_value_theory"
+  ]
+}
