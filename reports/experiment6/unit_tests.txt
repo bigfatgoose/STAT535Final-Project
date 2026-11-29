@@ -1,0 +1,18 @@
+test_analytical_ground_truth_threshold (test_experiment6.TestExperiment6SubsetSimulation.test_analytical_ground_truth_threshold) ... ok
+test_analytical_subset_simulation_beats_equal_budget_direct_mc (test_experiment6.TestExperiment6SubsetSimulation.test_analytical_subset_simulation_beats_equal_budget_direct_mc) ... ok
+test_au_beck_gamma_and_single_run_ci_validity (test_experiment6.TestExperiment6SubsetSimulation.test_au_beck_gamma_and_single_run_ci_validity) ... ok
+test_conditional_invariance_both_kernels_and_db_break (test_experiment6.TestExperiment6SubsetSimulation.test_conditional_invariance_both_kernels_and_db_break) ... ok
+test_financial_gaussian_benchmark_matches_ref_and_beats_direct_mc (test_experiment6.TestExperiment6SubsetSimulation.test_financial_gaussian_benchmark_matches_ref_and_beats_direct_mc) ... ok
+test_financial_heavy_tail_benchmark_uplift_and_sampler_accuracy (test_experiment6.TestExperiment6SubsetSimulation.test_financial_heavy_tail_benchmark_uplift_and_sampler_accuracy) ... ok
+test_fixed_seed_reproducibility (test_experiment6.TestExperiment6SubsetSimulation.test_fixed_seed_reproducibility) ... ok
+test_heavy_tail_garch_student_t_evaluator_accuracy_and_bounds (test_experiment6.TestExperiment6SubsetSimulation.test_heavy_tail_garch_student_t_evaluator_accuracy_and_bounds) ... ok
+test_mdd_handcrafted_paths_and_peak_includes_w0 (test_experiment6.TestExperiment6SubsetSimulation.test_mdd_handcrafted_paths_and_peak_includes_w0) ... ok
+test_mdd_monotonicity_in_horizon_and_threshold (test_experiment6.TestExperiment6SubsetSimulation.test_mdd_monotonicity_in_horizon_and_threshold) ... ok
+test_pure_stdlib_student_t_and_chi2_identities (test_experiment6.TestExperiment6SubsetSimulation.test_pure_stdlib_student_t_and_chi2_identities) ... ok
+test_scope_guardrails (test_experiment6.TestExperiment6SubsetSimulation.test_scope_guardrails) ... ok
+test_subset_simulation_tie_handling_edge_case (test_experiment6.TestExperiment6SubsetSimulation.test_subset_simulation_tie_handling_edge_case) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 1.087s
+
+OK

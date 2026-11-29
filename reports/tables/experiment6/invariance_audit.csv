@@ -1,0 +1,3 @@
+method,threshold_c,chain_steps,exact_mean,emp_mean,mean_abs_error,exact_var,emp_var,var_abs_error,acceptance_rate,lag1_autocorr,directional_asymmetry_error
+rev_mma,2.0,60000,2.373216,2.373797,0.000582,0.114279,0.111969,0.002310,0.6656,0.7981,0.0066
+nonrev_lifted_mma,2.0,60000,2.373216,2.377540,0.004324,0.114279,0.113139,0.001140,0.6645,0.8012,0.9510

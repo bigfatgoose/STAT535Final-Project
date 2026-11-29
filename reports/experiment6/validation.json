@@ -1,0 +1,28 @@
+{
+  "status": "passed",
+  "experiment": "6",
+  "run_manifest_sha256": "4ae37d130b43ffdf6328b924513ba1a5ed9fcffa80c2703de3bd0ac2231ef555",
+  "checks": [
+    "config, code, and artifact SHA-256 hashes verified",
+    "all 5 CSV tables present with exact row counts (including Benchmark 6C heavy-tail table)",
+    "analytical benchmark ground truth 1 - Phi(b) = 1.000e-4 verified",
+    "pure-stdlib Student-t and chi-square quantile identities verified",
+    "conditional invariance verified against exact truncated-normal moments for both Rev & NonRev kernels",
+    "non-reversible directional asymmetry (strict violation of detailed balance) verified",
+    "MDD recursion verified on hand-crafted paths with W_0 = 1 peak inclusion",
+    "financial GARCH_Gaussian__Gaussian (6B) and GARCH_StudentT__StudentT (6C) parameters match Exp 3a fits.json",
+    "Au & Beck (2001) per-run 95% CI coverage and Reference Direct MC uncertainty verified on 6A/6B/6C",
+    "13-test unit test suite passed"
+  ],
+  "analytical_p_true_verified": 0.00010000000000000017,
+  "exact_truncated_normal_mean": 2.37321553282284,
+  "exact_truncated_normal_var": 0.11427910041408307,
+  "heavy_tail_d030_uplift_vs_gaussian": 2.2857142857142856,
+  "check_code_sha256": "ccd68dfc173f02c8e6b0188082200917ebe17f323c7ee4c64a198e5751ddcb86",
+  "test_source_sha256": {
+    "tests/test_experiment6.py": "585c992913d920fdf3374f4d40be6296693ae719fb38e522c839e9215412542b"
+  },
+  "unit_tests_sha256": "54517d3b9c5f033262d6c2e8c6085debf840f675ebfbf3823a65593c8e5d6e0f",
+  "importance_sampling_executed": false,
+  "evt_executed": false
+}

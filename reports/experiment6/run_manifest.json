@@ -1,0 +1,152 @@
+{
+  "status": "computed_pending_validation",
+  "experiment": "6",
+  "run_at": "2026-11-29T03:40:06.407248+00:00",
+  "wall_seconds": 165.74499001500044,
+  "python": "3.11.2 (main, Oct  7 2026, 12:35:07) [GCC 12.2.0]",
+  "platform": "Linux-4.19.0-gvisor-x86_64-with-glibc2.36",
+  "configuration": {
+    "status": "approved",
+    "experiment": "6",
+    "title": "Rare-Event Tail-Risk Estimation via Subset Simulation (Direct MC vs. Reversible MMA vs. Non-Reversible Lifted MMA)",
+    "scope": "au_beck_2001_subset_simulation_and_skew_detailed_balance_nonreversible_comparison_with_heavy_tail_and_ci_coverage",
+    "allow_next_experiment": false,
+    "master_seed": 20261127,
+    "experiment_seed": 63501,
+    "output_dir": "reports/experiment6",
+    "table_dir": "reports/tables/experiment6",
+    "figure_dir": "reports/figures/experiment6",
+    "upstream_model_source": {
+      "repository": "bigfatgoose/STAT535Final-Project",
+      "file": "reports/experiment3a/fits.json",
+      "model_id": "GARCH_Gaussian__Gaussian",
+      "heavy_tail_model_id": "GARCH_StudentT__StudentT",
+      "note": "Exact frozen parameters from Experiment 3a (training_n=8293). Benchmark 6B uses GARCH_Gaussian__Gaussian and Benchmark 6C uses Exp 3a top-scoring GARCH_StudentT__StudentT (eval mean log-density 7.2517, lambda_lower=0.2329). Re-runnable with any Experiment 3b/4 selected model."
+    },
+    "analytical_benchmark": {
+      "id": "analytical_linear_gaussian",
+      "dimension": 20,
+      "target_probability": 0.0001,
+      "threshold_b": 3.7190164854556804,
+      "n_per_level": 500,
+      "p0": 0.1,
+      "direct_mc_budget": 2000,
+      "outer_replications": 60,
+      "primary_step_sizes": [
+        0.3,
+        0.8
+      ],
+      "step_size_sweep": [
+        0.25,
+        0.4,
+        0.6,
+        0.8,
+        1.2
+      ],
+      "sweep_outer_replications": 40,
+      "gamma_refresh": 0.05
+    },
+    "financial_benchmark": {
+      "id": "financial_garch_gaussian_copula_mdd",
+      "horizon_H": 63,
+      "latent_dimension": 126,
+      "us_weight_w": 0.5,
+      "drawdown_threshold_d": 0.3,
+      "reference_mc_paths": 150000,
+      "n_per_level": 500,
+      "p0": 0.1,
+      "direct_mc_budget": 2000,
+      "outer_replications": 40,
+      "step_sizes": [
+        0.35,
+        0.8
+      ],
+      "gamma_refresh": 0.05,
+      "garch_gaussian_params": {
+        "US": {
+          "mu": 0.0005837139228295613,
+          "omega": 1.8568629550025618e-06,
+          "alpha": 0.09346266962674388,
+          "beta": 0.8920422364967342,
+          "initial_variance": 0.00012961537830566625
+        },
+        "CA": {
+          "mu": 0.00045262544731765266,
+          "omega": 1.3120980199095614e-06,
+          "alpha": 0.10690718018767106,
+          "beta": 0.8799368176915972,
+          "initial_variance": 9.45456477599612e-05
+        },
+        "copula_rho": 0.6929747583766459
+      }
+    },
+    "financial_heavy_tail_benchmark": {
+      "id": "financial_garch_student_t_copula_mdd",
+      "horizon_H": 63,
+      "latent_dimension": 189,
+      "us_weight_w": 0.5,
+      "comparison_threshold_d": 0.3,
+      "drawdown_threshold_d": 0.35,
+      "reference_mc_paths": 100000,
+      "n_per_level": 500,
+      "p0": 0.1,
+      "direct_mc_budget": 2000,
+      "outer_replications": 40,
+      "step_sizes": [
+        0.35,
+        0.8
+      ],
+      "gamma_refresh": 0.05,
+      "garch_student_t_params": {
+        "US": {
+          "mu": 0.0006651799651582033,
+          "omega": 9.088707802897025e-07,
+          "alpha": 0.07249383241637727,
+          "beta": 0.9218624380475309,
+          "df": 5.838996383455184,
+          "initial_variance": 0.00012961537830566625
+        },
+        "CA": {
+          "mu": 0.0005432201639488511,
+          "omega": 8.817375125860946e-07,
+          "alpha": 0.08340315789340216,
+          "beta": 0.9062096178878267,
+          "df": 6.979419836382081,
+          "initial_variance": 9.45456477599612e-05
+        },
+        "copula_rho": 0.6788791508635599,
+        "copula_df": 7.60731676791375,
+        "copula_lambda_lower": 0.23292809260433636
+      }
+    },
+    "invariance_audit": {
+      "truncation_threshold": 2.0,
+      "chain_steps": 60000,
+      "burn_in": 2000,
+      "step_size": 0.8,
+      "gamma_refresh": 0.05
+    },
+    "excluded_this_step": [
+      "importance_sampling",
+      "extreme_value_theory",
+      "vine_copula",
+      "bayesian_inference"
+    ]
+  },
+  "config_sha256": "f9171e08ae2cbc4eb31bf163b2eeea5cf5f24e5d529f37d369f6a60d2a4326d4",
+  "code_sha256": {
+    "src/tailrisk/experiment6.py": "dff471509187a38222892c1b005425eada9de2ce1abee6a2a62f6e83903a324a",
+    "scripts/run_experiment6.py": "ca130ad5d48fc7ad3ee0731e0d36a742215328969741d617ea579e3462244b1c"
+  },
+  "artifacts_sha256": {
+    "reports/experiment6/EXPERIMENT6_REPORT.md": "1cd178dc6fc22f5afc3e632b9702bb443d335166f978d60917605db3593eff21",
+    "reports/experiment6/results.json": "b1df8a0907ee925d0aeba3db65227ba3c43d68c328cdb42ea12de6814b2ca770",
+    "reports/tables/experiment6/analytical_comparison.csv": "3b6a6ed5c3435a6579bee340f648eb962934af4985d81daae811bff46d7a8245",
+    "reports/tables/experiment6/financial_drawdown_comparison.csv": "dd1d41c326eeb103aad7d116d36f7defab4c734fb18b719b7bd1a5c498417383",
+    "reports/tables/experiment6/financial_heavy_tail_comparison.csv": "336b2c46873330dfb3aa6e87c6759cb33ec717dcd96232357722884b82b9918d",
+    "reports/tables/experiment6/invariance_audit.csv": "26ed2cef435f0cbfb4fa15700605556c950fd7c3f2d63a9f41fc6bcc812938e5",
+    "reports/tables/experiment6/step_size_sensitivity.csv": "32bf27611a84628ece6183294aa9534128a0f715aab111ee26ca7094b9bfe7ae"
+  },
+  "importance_sampling_executed": false,
+  "evt_executed": false
+}
