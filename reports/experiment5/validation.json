@@ -1,0 +1,29 @@
+{
+  "status": "passed",
+  "experiment": "5",
+  "run_manifest_sha256": "4a66d3b77685c7e004ebcaf21ca513037fb8107904d2923187a03963a4ef3e82",
+  "checks": [
+    "config, code, and artifact SHA-256 hashes verified",
+    "all 4 CSV tables present with exact row counts",
+    "global balance preserved (||pi*P - pi||_inf < 1e-14)",
+    "reversible chains satisfy detailed balance (< 1e-12)",
+    "non-reversible chains strictly break detailed balance (> 1e-3)",
+    "augmented marginal exactly recovers pi(x) (err < 1e-14)",
+    "Poisson equation residuals verified (< 1e-12)",
+    "exact finite-T asymptotic variance matches independent computation",
+    "both explicit counterexamples verified (variance_ratio > 1)",
+    "unit test suite passed (9/9 tests)"
+  ],
+  "max_stationarity_error": 2.7755575615628914e-17,
+  "max_poisson_residual": 3.552713678800501e-15,
+  "max_marginal_error": 0.0,
+  "min_nonrev_detailed_balance_error": 0.024750000000000005,
+  "counterexamples_verified": 2,
+  "check_code_sha256": "4204a712566d351ed8e61c4b4f9d962a4b81d4b6139906582d022c3ef67035e3",
+  "test_source_sha256": {
+    "tests/test_experiment5.py": "7aa9e3b84cfcc005dd60bec78b9f0ebc29c70b5cd5aff61fc617981509b86094"
+  },
+  "unit_tests_sha256": "70b904831397d0894cff40b1b7ac2ef47f12f4802065aa4f97fdedc4f574610a",
+  "subset_simulation_executed": false,
+  "financial_path_mcmc_executed": false
+}

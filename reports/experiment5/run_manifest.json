@@ -1,0 +1,103 @@
+{
+  "status": "computed_pending_validation",
+  "experiment": "5",
+  "run_at": "2026-11-29T02:14:42.865566+00:00",
+  "wall_seconds": 10.743149172998528,
+  "python": "3.11.2 (main, Oct  7 2026, 12:35:07) [GCC 12.2.0]",
+  "platform": "Linux-4.19.0-gvisor-x86_64-with-glibc2.36",
+  "configuration": {
+    "status": "approved",
+    "experiment": "5",
+    "title": "Finite-State Reversible vs. Non-Reversible Markov Chains",
+    "scope": "finite_state_markov_chain_theory_benchmarks_and_counterexamples",
+    "allow_next_experiment": false,
+    "master_seed": 20261127,
+    "experiment_seed": 53501,
+    "output_dir": "reports/experiment5",
+    "table_dir": "reports/tables/experiment5",
+    "figure_dir": "reports/figures/experiment5",
+    "benchmarks": [
+      "uniform_cycle",
+      "discrete_bimodal"
+    ],
+    "primary_parameters": {
+      "n_states": 10,
+      "lazy_stay": 0.1,
+      "uniform_cycle_flip_rate": 0.15,
+      "uniform_cycle_counterexample_flip_rate": 0.45,
+      "discrete_bimodal_flip_rate": 0.1,
+      "discrete_bimodal_counterexample_flip_rate": 0.5
+    },
+    "monte_carlo": {
+      "chain_length": 1000,
+      "replications": 2000,
+      "chain_length_convergence_grid": [
+        200,
+        500,
+        1000,
+        2000,
+        5000
+      ]
+    },
+    "sweeps": {
+      "gamma_grid": [
+        0.05,
+        0.1,
+        0.15,
+        0.2,
+        0.25,
+        0.3,
+        0.35,
+        0.4,
+        0.45,
+        0.5,
+        0.55,
+        0.6,
+        0.65
+      ],
+      "n_grid": [
+        6,
+        8,
+        10,
+        12,
+        14,
+        16
+      ]
+    },
+    "tolerances": {
+      "row_sum_tol": 1e-12,
+      "stationarity_tol": 1e-12,
+      "reversible_detailed_balance_tol": 1e-12,
+      "nonreversible_detailed_balance_min": 0.001,
+      "marginal_tol": 1e-12,
+      "poisson_residual_tol": 1e-10,
+      "poisson_centering_tol": 1e-10,
+      "empirical_rel_tol": 0.1
+    },
+    "scope_guardrail": {
+      "decoupled_from_exp1_to_exp4": true,
+      "contains_exp6_financial_sampler": false
+    },
+    "excluded_this_step": [
+      "subset_simulation",
+      "financial_path_mcmc",
+      "drawdown_simulation",
+      "extreme_value_theory"
+    ]
+  },
+  "config_sha256": "546b5a0db53eba399591f5d8adfa0d187c75ef86555fcadbf229d543ac23be83",
+  "code_sha256": {
+    "src/tailrisk/experiment5.py": "bb2259d5ee12769328698d7a27c94b6804f430836b06f6cd170c54b160fae5b2",
+    "scripts/run_experiment5.py": "ac441bb4e3a992303fbf29c99f13812c6dd4cbea87827f4af4775f3daf10a2db"
+  },
+  "artifacts_sha256": {
+    "reports/experiment5/EXPERIMENT5_REPORT.md": "e19c1dde35e4759943f12e80646cf953d8e825d68d8930388c3c8a0b543abed9",
+    "reports/experiment5/results.json": "d861ecdb327b81836078d9b4ae6f24666561371908f3e3b9684670aa1831ef4e",
+    "reports/tables/experiment5/gamma_sweep.csv": "396e38875632d3aee4b64968ddf66e5fa9db7158c7bce0125d842f95c4828ba7",
+    "reports/tables/experiment5/n_scaling.csv": "7c3e1152b86192799f480eb2b4840f881ee840687772dafa8a54ddb17f31894f",
+    "reports/tables/experiment5/primary_summary.csv": "c0637ced5e963c53c7940183a777c983669e18aeaee9ac344c69762690d43b87",
+    "reports/tables/experiment5/t_convergence.csv": "4528a8cb97f5b57b7efd4484d9b217ccc5e3a4abfe042813af4cd9d3d2f6b6f5"
+  },
+  "subset_simulation_executed": false,
+  "financial_path_mcmc_executed": false
+}

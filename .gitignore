@@ -160,3 +160,20 @@ secrets/
 !/reports/tables/experiment3a/residual_diagnostics.csv
 !/reports/tables/experiment3a/rolling_dependence.csv
 !/reports/tables/experiment3a/time_blocks.csv
+
+# Experiment 5
+!/reports/experiment5/
+!/reports/figures/experiment5/
+!/reports/tables/experiment5/
+!/reports/experiment5/EXPERIMENT5_REPORT.md
+!/reports/experiment5/results.json
+!/reports/experiment5/run_manifest.json
+!/reports/experiment5/unit_tests.txt
+!/reports/experiment5/validation.json
+!/reports/figures/experiment5/gamma_sensitivity.png
+!/reports/figures/experiment5/state_space_scaling.png
+!/reports/figures/experiment5/chain_length_convergence.png
+!/reports/tables/experiment5/primary_summary.csv
+!/reports/tables/experiment5/gamma_sweep.csv
+!/reports/tables/experiment5/n_scaling.csv
+!/reports/tables/experiment5/t_convergence.csv

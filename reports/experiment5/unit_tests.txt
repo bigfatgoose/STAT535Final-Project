@@ -1,0 +1,14 @@
+test_all_six_primary_cases_empirical_match_exact_finite_t_theory (test_experiment5.TestExperiment5MarkovTheory.test_all_six_primary_cases_empirical_match_exact_finite_t_theory) ... ok
+test_discrete_bimodal_counterexample_nonrev_worse (test_experiment5.TestExperiment5MarkovTheory.test_discrete_bimodal_counterexample_nonrev_worse) ... ok
+test_discrete_bimodal_positive_benchmarks (test_experiment5.TestExperiment5MarkovTheory.test_discrete_bimodal_positive_benchmarks) ... ok
+test_finite_t_exact_converges_to_poisson_limit (test_experiment5.TestExperiment5MarkovTheory.test_finite_t_exact_converges_to_poisson_limit) ... ok
+test_fixed_seed_reproducibility (test_experiment5.TestExperiment5MarkovTheory.test_fixed_seed_reproducibility) ... ok
+test_scope_guardrail_no_exp6_leakage (test_experiment5.TestExperiment5MarkovTheory.test_scope_guardrail_no_exp6_leakage) ... ok
+test_uniform_cycle_counterexample_nonrev_worse (test_experiment5.TestExperiment5MarkovTheory.test_uniform_cycle_counterexample_nonrev_worse) ... ok
+test_uniform_cycle_half_indicator (test_experiment5.TestExperiment5MarkovTheory.test_uniform_cycle_half_indicator) ... ok
+test_uniform_cycle_positive_benchmarks (test_experiment5.TestExperiment5MarkovTheory.test_uniform_cycle_positive_benchmarks) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.040s
+
+OK
