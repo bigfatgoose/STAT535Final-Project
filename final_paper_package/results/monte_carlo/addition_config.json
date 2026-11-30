@@ -1,0 +1,22 @@
+{
+  "seed": 20261127,
+  "prefix": 30,
+  "N": 500,
+  "p0": 0.1,
+  "step": 0.8,
+  "cap": 5000,
+  "max_levels": 12,
+  "analytic_repeats": 30,
+  "state_repeats": 10,
+  "state_quantiles": [
+    0.1,
+    0.5,
+    0.9
+  ],
+  "thresholds": [
+    0.2,
+    0.35
+  ],
+  "selection": "nearest training historical joint next-step state to empirical quantiles of mean conditional standard deviation; ties earliest index",
+  "purpose": "2x2 analytic completion and conditional scenario sensitivity; no tuning"
+}

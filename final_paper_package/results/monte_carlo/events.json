@@ -1,0 +1,698 @@
+[
+  {
+    "id": "analytic_linear_d189_p0.0001",
+    "kind": "analytic_linear",
+    "latent_dimension": 189,
+    "target_threshold": 3.7190164854556804,
+    "initial_state": null,
+    "model": {
+      "distribution": "independent_standard_normal"
+    },
+    "reference": {
+      "reference_type": "analytic_truth",
+      "probability": 0.0001,
+      "absolute_error_estimate": 0.0
+    }
+  },
+  {
+    "id": "analytic_linear_d189_p1e-06",
+    "kind": "analytic_linear",
+    "latent_dimension": 189,
+    "target_threshold": 4.753424308822899,
+    "initial_state": null,
+    "model": {
+      "distribution": "independent_standard_normal"
+    },
+    "reference": {
+      "reference_type": "analytic_truth",
+      "probability": 1e-06,
+      "absolute_error_estimate": 0.0
+    }
+  },
+  {
+    "id": "analytic_linear_d20_p0.0001",
+    "kind": "analytic_linear",
+    "latent_dimension": 20,
+    "target_threshold": 3.7190164854556804,
+    "initial_state": null,
+    "model": {
+      "distribution": "independent_standard_normal"
+    },
+    "reference": {
+      "reference_type": "analytic_truth",
+      "probability": 0.0001,
+      "absolute_error_estimate": 0.0
+    }
+  },
+  {
+    "id": "analytic_linear_d20_p1e-06",
+    "kind": "analytic_linear",
+    "latent_dimension": 20,
+    "target_threshold": 4.753424308822899,
+    "initial_state": null,
+    "model": {
+      "distribution": "independent_standard_normal"
+    },
+    "reference": {
+      "reference_type": "analytic_truth",
+      "probability": 1e-06,
+      "absolute_error_estimate": 0
+    }
+  },
+  {
+    "id": "path_H63_mdd_0.1",
+    "kind": "mdd",
+    "latent_distribution": "independent_standard_normal",
+    "latent_dimension": 189,
+    "score_interface": "tailrisk.experiment4.score(z,event)",
+    "initial_state": {
+      "origin": "training_end_2017-07-27",
+      "first_step_variance": [
+        2.4591385369591224e-05,
+        2.290207604523002e-05
+      ],
+      "parameters": [
+        {
+          "mu": 0.0006651799651582033,
+          "omega": 9.088707802897025e-07,
+          "alpha": 0.07249383241637727,
+          "beta": 0.9218624380475309,
+          "df": 5.838996383455184
+        },
+        {
+          "mu": 0.0005432201639488511,
+          "omega": 8.817375125860946e-07,
+          "alpha": 0.08340315789340216,
+          "beta": 0.9062096178878267,
+          "df": 6.979419836382081
+        }
+      ],
+      "copula": {
+        "rho": 0.6788791508635599,
+        "df": 7.60731676791375
+      },
+      "streams": [
+        {
+          "entropy": 20261127,
+          "spawn_key": [
+            3,
+            1,
+            0
+          ]
+        },
+        {
+          "entropy": 20261127,
+          "spawn_key": [
+            3,
+            1,
+            1
+          ]
+        },
+        {
+          "entropy": 20261127,
+          "spawn_key": [
+            3,
+            1,
+            2
+          ]
+        },
+        {
+          "entropy": 20261127,
+          "spawn_key": [
+            3,
+            1,
+            3
+          ]
+        },
+        {
+          "entropy": 20261127,
+          "spawn_key": [
+            3,
+            1,
+            4
+          ]
+        },
+        {
+          "entropy": 20261127,
+          "spawn_key": [
+            3,
+            1,
+            5
+          ]
+        },
+        {
+          "entropy": 20261127,
+          "spawn_key": [
+            3,
+            1,
+            6
+          ]
+        },
+        {
+          "entropy": 20261127,
+          "spawn_key": [
+            3,
+            1,
+            7
+          ]
+        },
+        {
+          "entropy": 20261127,
+          "spawn_key": [
+            3,
+            1,
+            8
+          ]
+        },
+        {
+          "entropy": 20261127,
+          "spawn_key": [
+            3,
+            1,
+            9
+          ]
+        }
+      ]
+    },
+    "model": {
+      "id": "GARCH_StudentT__StudentT",
+      "parameters": [
+        {
+          "mu": 0.0006651799651582033,
+          "omega": 9.088707802897025e-07,
+          "alpha": 0.07249383241637727,
+          "beta": 0.9218624380475309,
+          "df": 5.838996383455184
+        },
+        {
+          "mu": 0.0005432201639488511,
+          "omega": 8.817375125860946e-07,
+          "alpha": 0.08340315789340216,
+          "beta": 0.9062096178878267,
+          "df": 6.979419836382081
+        }
+      ],
+      "copula": {
+        "rho": 0.6788791508635599,
+        "df": 7.60731676791375
+      }
+    },
+    "horizon": 63,
+    "weight": 0.5,
+    "loss_threshold": 0.1,
+    "target_threshold": 0.10536051565782631,
+    "reference": {
+      "reference_type": "uncertain_high_dimensional_mc_estimate",
+      "probability": 0.017953,
+      "uncertainty": {
+        "method": "pooled independent formal paths, exact binomial CI",
+        "ci95": [
+          0.017693651624656057,
+          0.01821514586222434
+        ],
+        "n": 1000000,
+        "hits": 17953,
+        "independent_of_constituent_repeats": false,
+        "bias_rmse_of_constituent_repeats": null
+      }
+    },
+    "definition": "maximum log drawdown depth"
+  },
+  {
+    "id": "path_H63_mdd_0.2",
+    "kind": "mdd",
+    "latent_distribution": "independent_standard_normal",
+    "latent_dimension": 189,
+    "score_interface": "tailrisk.experiment4.score(z,event)",
+    "initial_state": {
+      "origin": "training_end_2017-07-27",
+      "first_step_variance": [
+        2.4591385369591224e-05,
+        2.290207604523002e-05
+      ],
+      "parameters": [
+        {
+          "mu": 0.0006651799651582033,
+          "omega": 9.088707802897025e-07,
+          "alpha": 0.07249383241637727,
+          "beta": 0.9218624380475309,
+          "df": 5.838996383455184
+        },
+        {
+          "mu": 0.0005432201639488511,
+          "omega": 8.817375125860946e-07,
+          "alpha": 0.08340315789340216,
+          "beta": 0.9062096178878267,
+          "df": 6.979419836382081
+        }
+      ],
+      "copula": {
+        "rho": 0.6788791508635599,
+        "df": 7.60731676791375
+      },
+      "streams": [
+        {
+          "entropy": 20261127,
+          "spawn_key": [
+            3,
+            1,
+            0
+          ]
+        },
+        {
+          "entropy": 20261127,
+          "spawn_key": [
+            3,
+            1,
+            1
+          ]
+        },
+        {
+          "entropy": 20261127,
+          "spawn_key": [
+            3,
+            1,
+            2
+          ]
+        },
+        {
+          "entropy": 20261127,
+          "spawn_key": [
+            3,
+            1,
+            3
+          ]
+        },
+        {
+          "entropy": 20261127,
+          "spawn_key": [
+            3,
+            1,
+            4
+          ]
+        },
+        {
+          "entropy": 20261127,
+          "spawn_key": [
+            3,
+            1,
+            5
+          ]
+        },
+        {
+          "entropy": 20261127,
+          "spawn_key": [
+            3,
+            1,
+            6
+          ]
+        },
+        {
+          "entropy": 20261127,
+          "spawn_key": [
+            3,
+            1,
+            7
+          ]
+        },
+        {
+          "entropy": 20261127,
+          "spawn_key": [
+            3,
+            1,
+            8
+          ]
+        },
+        {
+          "entropy": 20261127,
+          "spawn_key": [
+            3,
+            1,
+            9
+          ]
+        }
+      ]
+    },
+    "model": {
+      "id": "GARCH_StudentT__StudentT",
+      "parameters": [
+        {
+          "mu": 0.0006651799651582033,
+          "omega": 9.088707802897025e-07,
+          "alpha": 0.07249383241637727,
+          "beta": 0.9218624380475309,
+          "df": 5.838996383455184
+        },
+        {
+          "mu": 0.0005432201639488511,
+          "omega": 8.817375125860946e-07,
+          "alpha": 0.08340315789340216,
+          "beta": 0.9062096178878267,
+          "df": 6.979419836382081
+        }
+      ],
+      "copula": {
+        "rho": 0.6788791508635599,
+        "df": 7.60731676791375
+      }
+    },
+    "horizon": 63,
+    "weight": 0.5,
+    "loss_threshold": 0.2,
+    "target_threshold": 0.22314355131420976,
+    "reference": {
+      "reference_type": "uncertain_high_dimensional_mc_estimate",
+      "probability": 0.000474,
+      "uncertainty": {
+        "method": "pooled independent formal paths, exact binomial CI",
+        "ci95": [
+          0.00043229226965044106,
+          0.0005186439657479301
+        ],
+        "n": 1000000,
+        "hits": 474,
+        "independent_of_constituent_repeats": false,
+        "bias_rmse_of_constituent_repeats": null
+      }
+    },
+    "definition": "maximum log drawdown depth"
+  },
+  {
+    "id": "path_H63_mdd_0.3",
+    "kind": "mdd",
+    "latent_distribution": "independent_standard_normal",
+    "latent_dimension": 189,
+    "score_interface": "tailrisk.experiment4.score(z,event)",
+    "initial_state": {
+      "origin": "training_end_2017-07-27",
+      "first_step_variance": [
+        2.4591385369591224e-05,
+        2.290207604523002e-05
+      ],
+      "parameters": [
+        {
+          "mu": 0.0006651799651582033,
+          "omega": 9.088707802897025e-07,
+          "alpha": 0.07249383241637727,
+          "beta": 0.9218624380475309,
+          "df": 5.838996383455184
+        },
+        {
+          "mu": 0.0005432201639488511,
+          "omega": 8.817375125860946e-07,
+          "alpha": 0.08340315789340216,
+          "beta": 0.9062096178878267,
+          "df": 6.979419836382081
+        }
+      ],
+      "copula": {
+        "rho": 0.6788791508635599,
+        "df": 7.60731676791375
+      },
+      "streams": [
+        {
+          "entropy": 20261127,
+          "spawn_key": [
+            3,
+            1,
+            0
+          ]
+        },
+        {
+          "entropy": 20261127,
+          "spawn_key": [
+            3,
+            1,
+            1
+          ]
+        },
+        {
+          "entropy": 20261127,
+          "spawn_key": [
+            3,
+            1,
+            2
+          ]
+        },
+        {
+          "entropy": 20261127,
+          "spawn_key": [
+            3,
+            1,
+            3
+          ]
+        },
+        {
+          "entropy": 20261127,
+          "spawn_key": [
+            3,
+            1,
+            4
+          ]
+        },
+        {
+          "entropy": 20261127,
+          "spawn_key": [
+            3,
+            1,
+            5
+          ]
+        },
+        {
+          "entropy": 20261127,
+          "spawn_key": [
+            3,
+            1,
+            6
+          ]
+        },
+        {
+          "entropy": 20261127,
+          "spawn_key": [
+            3,
+            1,
+            7
+          ]
+        },
+        {
+          "entropy": 20261127,
+          "spawn_key": [
+            3,
+            1,
+            8
+          ]
+        },
+        {
+          "entropy": 20261127,
+          "spawn_key": [
+            3,
+            1,
+            9
+          ]
+        }
+      ]
+    },
+    "model": {
+      "id": "GARCH_StudentT__StudentT",
+      "parameters": [
+        {
+          "mu": 0.0006651799651582033,
+          "omega": 9.088707802897025e-07,
+          "alpha": 0.07249383241637727,
+          "beta": 0.9218624380475309,
+          "df": 5.838996383455184
+        },
+        {
+          "mu": 0.0005432201639488511,
+          "omega": 8.817375125860946e-07,
+          "alpha": 0.08340315789340216,
+          "beta": 0.9062096178878267,
+          "df": 6.979419836382081
+        }
+      ],
+      "copula": {
+        "rho": 0.6788791508635599,
+        "df": 7.60731676791375
+      }
+    },
+    "horizon": 63,
+    "weight": 0.5,
+    "loss_threshold": 0.3,
+    "target_threshold": 0.35667494393873234,
+    "reference": {
+      "reference_type": "uncertain_high_dimensional_mc_estimate",
+      "probability": 3.9e-05,
+      "uncertainty": {
+        "method": "pooled independent formal paths, exact binomial CI",
+        "ci95": [
+          2.773295486035709e-05,
+          5.331390228620967e-05
+        ],
+        "n": 1000000,
+        "hits": 39,
+        "independent_of_constituent_repeats": false,
+        "bias_rmse_of_constituent_repeats": null
+      }
+    },
+    "definition": "maximum log drawdown depth"
+  },
+  {
+    "id": "path_H63_mdd_0.35",
+    "kind": "mdd",
+    "latent_distribution": "independent_standard_normal",
+    "latent_dimension": 189,
+    "score_interface": "tailrisk.experiment4.score(z,event)",
+    "initial_state": {
+      "origin": "training_end_2017-07-27",
+      "first_step_variance": [
+        2.4591385369591224e-05,
+        2.290207604523002e-05
+      ],
+      "parameters": [
+        {
+          "mu": 0.0006651799651582033,
+          "omega": 9.088707802897025e-07,
+          "alpha": 0.07249383241637727,
+          "beta": 0.9218624380475309,
+          "df": 5.838996383455184
+        },
+        {
+          "mu": 0.0005432201639488511,
+          "omega": 8.817375125860946e-07,
+          "alpha": 0.08340315789340216,
+          "beta": 0.9062096178878267,
+          "df": 6.979419836382081
+        }
+      ],
+      "copula": {
+        "rho": 0.6788791508635599,
+        "df": 7.60731676791375
+      },
+      "streams": [
+        {
+          "entropy": 20261127,
+          "spawn_key": [
+            3,
+            1,
+            0
+          ]
+        },
+        {
+          "entropy": 20261127,
+          "spawn_key": [
+            3,
+            1,
+            1
+          ]
+        },
+        {
+          "entropy": 20261127,
+          "spawn_key": [
+            3,
+            1,
+            2
+          ]
+        },
+        {
+          "entropy": 20261127,
+          "spawn_key": [
+            3,
+            1,
+            3
+          ]
+        },
+        {
+          "entropy": 20261127,
+          "spawn_key": [
+            3,
+            1,
+            4
+          ]
+        },
+        {
+          "entropy": 20261127,
+          "spawn_key": [
+            3,
+            1,
+            5
+          ]
+        },
+        {
+          "entropy": 20261127,
+          "spawn_key": [
+            3,
+            1,
+            6
+          ]
+        },
+        {
+          "entropy": 20261127,
+          "spawn_key": [
+            3,
+            1,
+            7
+          ]
+        },
+        {
+          "entropy": 20261127,
+          "spawn_key": [
+            3,
+            1,
+            8
+          ]
+        },
+        {
+          "entropy": 20261127,
+          "spawn_key": [
+            3,
+            1,
+            9
+          ]
+        }
+      ]
+    },
+    "model": {
+      "id": "GARCH_StudentT__StudentT",
+      "parameters": [
+        {
+          "mu": 0.0006651799651582033,
+          "omega": 9.088707802897025e-07,
+          "alpha": 0.07249383241637727,
+          "beta": 0.9218624380475309,
+          "df": 5.838996383455184
+        },
+        {
+          "mu": 0.0005432201639488511,
+          "omega": 8.817375125860946e-07,
+          "alpha": 0.08340315789340216,
+          "beta": 0.9062096178878267,
+          "df": 6.979419836382081
+        }
+      ],
+      "copula": {
+        "rho": 0.6788791508635599,
+        "df": 7.60731676791375
+      }
+    },
+    "horizon": 63,
+    "weight": 0.5,
+    "loss_threshold": 0.35,
+    "target_threshold": 0.4307829160924542,
+    "reference": {
+      "reference_type": "uncertain_high_dimensional_mc_estimate",
+      "probability": 1.1e-05,
+      "uncertainty": {
+        "method": "pooled independent formal paths, exact binomial CI",
+        "ci95": [
+          5.491172746671714e-06,
+          1.9681953073224105e-05
+        ],
+        "n": 1000000,
+        "hits": 11,
+        "independent_of_constituent_repeats": false,
+        "bias_rmse_of_constituent_repeats": null
+      }
+    },
+    "definition": "maximum log drawdown depth"
+  }
+]
