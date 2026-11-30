@@ -196,6 +196,3 @@ secrets/
 !/reports/tables/experiment6/financial_drawdown_comparison.csv
 !/reports/tables/experiment6/financial_heavy_tail_comparison.csv
 !/reports/tables/experiment6/invariance_audit.csv
-
-# Curated final-paper aggregate tables; licensed source rows remain excluded.
-!/final_paper_package/results/**/*.csv
